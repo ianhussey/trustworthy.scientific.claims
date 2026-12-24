@@ -15,4 +15,4 @@ GRIMMER extends the GRIM test to check whether reported standard deviations are 
 
 ## Tools implementing GRIMMER
 
-- [scrutiny](/tools/scrutiny/) — R package
+{{< implementations >}}

@@ -15,4 +15,4 @@ The GRIM test checks whether a reported mean is mathematically consistent with t
 
 ## Tools implementing GRIM
 
-- [scrutiny](/tools/scrutiny/) — R package
+{{< implementations >}}

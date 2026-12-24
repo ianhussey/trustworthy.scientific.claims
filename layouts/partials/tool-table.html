@@ -1,0 +1,19 @@
+{{/* Table of tools. Context: a dict of tools (list of pages) and showMethods (bool). */}}
+{{ $kinds := dict "r-package" "R package" "python-package" "Python package" "web-app" "Web app" "ai-tool" "AI tool" }}
+<div class="tool-table">
+<table>
+  <thead><tr><th>Tool</th><th>Type</th>{{ if .showMethods }}<th>Methods</th>{{ end }}<th>Multi-item scales</th><th>Source code</th><th>Our evaluation</th></tr></thead>
+  <tbody>
+  {{ range .tools }}
+    <tr>
+      <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+      <td>{{ index $kinds (.Params.tool_type | default "") | default "Not recorded" }}</td>
+      {{ if $.showMethods }}<td>{{ range $i, $m := .Params.implements_methods }}{{ if $i }}, {{ end }}{{ with site.GetPage (print "/methods/" $m) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ $m }}{{ end }}{{ end }}</td>{{ end }}
+      <td>{{ .Params.multi_item | default "Not applicable" }}</td>
+      <td>{{ .Params.source_code | default "Not recorded" }}</td>
+      <td>{{ .Params.evaluation | default "Not yet evaluated" }}</td>
+    </tr>
+  {{ end }}
+  </tbody>
+</table>
+</div>

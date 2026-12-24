@@ -7,7 +7,10 @@ summary: "An R package for testing the consistency of reported statistics, imple
 tags: ["r-package", "article", "means", "standard deviation"]
 categories: ["means", "standard-deviations"]
 implements_methods: ["grim", "grimmer"]
-tool_url: "https://github.com/ianhussey/scrutiny"
+tool_url: "https://lhdjung.github.io/scrutiny/"
+tool_type: "r-package"
+source_code: "Open"
+multi_item: "Setting provided"
 language: "R"
 ---
 

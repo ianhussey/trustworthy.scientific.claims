@@ -7,7 +7,9 @@ summary: "An R package for recalculating p values and SMD effect sizes from mean
 tags: ["r-package", "article", "table 1", "baseline", "outcomes", "t-test", "SMD", "Cohen's d"]
 categories: ["p-values", "effect-sizes", "means", "standard-deviations", "sample-sizes"]
 implements_methods: []
-tool_url: ""
+tool_url: "https://ianhussey.github.io/recalc/"
+tool_type: "r-package"
+source_code: "Open"
 language: "R"
 ---
 

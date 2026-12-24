@@ -1,0 +1,14 @@
+{{ define "main" }}
+  <header>
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose">{{ .Content }}</section>
+  <div class="hexes"><div class="hexes-inner">
+    {{ range .RegularPages.ByTitle }}{{ partial "hex.html" . }}{{ end }}
+  </div></div>
+  <section class="prose dark:prose-invert max-w-full">
+    <h2>All tools</h2>
+    {{ partial "tool-table.html" (dict "tools" .RegularPages.ByTitle "showMethods" true) }}
+  </section>
+{{ end }}

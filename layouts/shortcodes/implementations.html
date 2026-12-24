@@ -1,0 +1,3 @@
+{{- $id := .Page.Params.methods_id -}}
+{{- $tools := where (where site.RegularPages "Section" "tools") "Params.implements_methods" "intersect" (slice $id) -}}
+{{- partial "tool-table.html" (dict "tools" $tools.ByTitle "showMethods" false) -}}
