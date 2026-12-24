@@ -1,18 +1,24 @@
 ---
 title: "GRIMMER"
-date: 2025-02-16
-draft: false
-summary: "Extends GRIM to test the consistency of reported standard deviations with reported means and sample sizes."
-tags: ["consistency-testing"]
-categories: ["means", "standard-deviations", "sample-sizes"]
+summary: "Checks whether a reported standard deviation is possible, given the mean, the sample size and whole-number data."
+family: "granularity"
+artifacts: ["means", "standard-deviations", "sample-sizes"]
 methods_id: "grimmer"
-year_introduced: 2017
+year_introduced: 2016
 ---
 
-## GRIMMER
+GRIMMER extends GRIM to standard deviations. It asks whether any set of whole numbers could produce the reported mean and the reported standard deviation together.
 
-GRIMMER extends the GRIM test to check whether reported standard deviations are consistent with reported means and sample sizes, assuming integer-valued data. Where GRIM tests the granularity of means, GRIMMER applies analogous mathematical constraints to standard deviations.
+## Before you use it
 
-## Tools implementing GRIMMER
+The assumptions of GRIM apply, including the need to account for scores averaged over several items.
+
+## Learn more
+
+- [Full explanation in *Trustworthiness Assessment and Forensic Meta-Science*](https://trustworthyresear.ch/chapters/granularity_methods.html#sec-grimmer)
+- [Anaya (2016)](https://doi.org/10.7287/peerj.preprints.2400v1)
+- [Allard (2018)](https://aurelienallard.netlify.app/post/anaytic-grimmer-possibility-standard-deviations/)
+
+## Tools
 
 {{< implementations >}}

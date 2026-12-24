@@ -1,18 +1,23 @@
 ---
 title: "GRIM"
-date: 2025-02-16
-draft: false
-summary: "Granularity-Related Inconsistency of Means — tests whether reported means are mathematically possible given the sample size."
-tags: ["consistency-testing"]
-categories: ["means", "sample-sizes"]
+summary: "Checks whether a reported mean is possible, given the sample size and whole-number data."
+family: "granularity"
+artifacts: ["means", "sample-sizes"]
 methods_id: "grim"
 year_introduced: 2016
 ---
 
-## GRIM (Granularity-Related Inconsistency of Means)
+GRIM stands for Granularity-Related Inconsistency of Means. The mean of whole-number scores can only take certain values for a given sample size. For example, 20 people answering one Likert item cannot have a mean of 1.47, because their total score would have to be 29.4.
 
-The GRIM test checks whether a reported mean is mathematically consistent with the reported sample size, assuming integer-valued data. For example, if a study reports a mean of 1.47 for 20 participants on a Likert scale, GRIM checks whether any combination of 20 integers can produce exactly that mean.
+## Before you use it
 
-## Tools implementing GRIM
+The data must be whole numbers. When a score is the average of several items, the number of items must be taken into account, or correct means can be flagged as impossible. With large samples every mean is possible, so the test cannot find anything.
+
+## Learn more
+
+- [Full explanation in *Trustworthiness Assessment and Forensic Meta-Science*](https://trustworthyresear.ch/chapters/granularity_methods.html#sec-grim)
+- [Brown and Heathers (2017)](https://doi.org/10.1177/1948550616673876)
+
+## Tools
 
 {{< implementations >}}

@@ -4,7 +4,7 @@ date: 2026-03-24
 draft: false
 summary: "A collection of open science integrity guides for post-publication peer review and forensic meta-science."
 tags: ["post-publication-peer-review", "forensic-meta-science", "trustworthiness", "COSIG"]
-categories: ["images", "data", "text", "statistics"]
+artifacts: ["images"]
 ---
 
 ## COSIG: Collection of Open Science Integrity Guides

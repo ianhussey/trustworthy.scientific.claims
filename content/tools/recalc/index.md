@@ -1,18 +1,15 @@
 ---
 title: "recalc"
-date: 2025-02-16
-draft: false
-authors: ["ian-hussey"]
-summary: "An R package for recalculating p values and SMD effect sizes from means, standard deviations, and sample sizes."
-tags: ["r-package", "article", "table 1", "baseline", "outcomes", "t-test", "SMD", "Cohen's d"]
-categories: ["p-values", "effect-sizes", "means", "standard-deviations", "sample-sizes"]
-implements_methods: []
-tool_url: "https://ianhussey.github.io/recalc/"
+summary: "An R package that recalculates p values, effect sizes and other results from reported statistics."
 tool_type: "r-package"
+implements_methods: ["p-values-from-test-statistics", "results-from-summary-statistics", "odds-ratios-from-counts", "whole-sample-from-subgroups"]
+artifacts: ["p-values", "test-statistics", "degrees-of-freedom", "means", "standard-deviations", "sample-sizes", "effect-sizes", "counts-and-percentages", "confidence-intervals"]
+authors: ["ian-hussey"]
 source_code: "Open"
-language: "R"
+runs_on: "Own code"
+tool_url: "https://ianhussey.github.io/recalc/"
+code_url: "https://github.com/ianhussey/recalc"
+last_checked: 2026-12-24
 ---
 
-## recalc
-
-recalc is for recalculating p values and SMD effect sizes from M/SD/N, e.g., from tables of baseline characteristics or outcome data.
+recalc takes into account the rounding of the reported numbers and the choices that articles often leave unstated, so it gives a range of possible results.

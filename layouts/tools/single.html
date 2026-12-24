@@ -1,0 +1,27 @@
+{{ define "main" }}
+  <article class="tool-page">
+    <header class="tool-header">
+      <div>
+        <p><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p>
+        <h1 class="mt-2 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+        <p class="mt-3 text-lg">{{ .Params.summary }}</p>
+      </div>
+      {{ partial "hex.html" . }}
+    </header>
+    <section class="prose dark:prose-invert max-w-prose">
+      {{ .Content }}
+      <table>
+        <tbody>
+          <tr><th>Type</th><td>{{ (index (where site.Data.tool_types "id" .Params.tool_type) 0).name }}</td></tr>
+          <tr><th>Methods</th><td>{{ partial "method-links.html" .Params.implements_methods }}</td></tr>
+          {{ with .Params.multi_item }}<tr><th>Multi-item scales</th><td>{{ . }}</td></tr>{{ end }}
+          {{ with .Params.runs_on }}<tr><th>Runs on</th><td>{{ . }}</td></tr>{{ end }}
+          <tr><th>Source code</th><td>{{ .Params.source_code | default "Not recorded" }}{{ with .Params.code_url }} (<a href="{{ . }}">view</a>){{ end }}</td></tr>
+          {{ with .Params.authors }}<tr><th>People</th><td>{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (print "/authors/" $a) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</td></tr>{{ end }}
+          <tr><th>Details last checked</th><td>{{ time.Format "2 January 2006" .Params.last_checked }}</td></tr>
+        </tbody>
+      </table>
+      <p><a href="{{ .Params.tool_url }}">Go to {{ .Title }}</a></p>
+    </section>
+  </article>
+{{ end }}

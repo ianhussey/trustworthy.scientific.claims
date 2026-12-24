@@ -1,6 +1,6 @@
 {{/* One tool as a hexagon: its logo if the page bundle has a *hex* image, otherwise its name on a colour set by kind. */}}
 {{ $img := .Resources.GetMatch "*hex*" }}
-<a class="hex hex--{{ .Params.tool_type | default "other" }}" href="{{ .RelPermalink }}" title="{{ .Title }}: {{ .Params.summary }}">
+<a class="hex hex--{{ .Params.tool_type }}" href="{{ .RelPermalink }}" title="{{ .Title }}: {{ .Params.summary }}">
   {{ with $img }}
     {{ $r := .Resize "320x png" }}
     <img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ $.Title }}" loading="lazy">

@@ -4,7 +4,7 @@ date: 2026-03-24
 draft: false
 summary: "A free online book by James Heathers introducing forensic meta-science techniques, with worked examples and R code."
 tags: ["forensic-meta-science", "GRIM", "GRIMMER", "SPRITE", "book"]
-categories: ["means", "standard-deviations", "sample-sizes", "images"]
+artifacts: ["means", "standard-deviations", "sample-sizes", "images"]
 ---
 
 ## An Introduction to Forensic Metascience

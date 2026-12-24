@@ -1,19 +1,13 @@
 ---
 title: "port"
-date: 2026-12-24
-draft: false
-authors: ["ian-hussey"]
-summary: "An R package that checks whether a reported, rounded correlation matrix is possible."
-tags: ["r-package"]
-categories: ["correlations"]
+summary: "An R package that checks whether a reported, rounded table of correlations is possible."
 tool_type: "r-package"
-implements_methods: []
+implements_methods: ["correlation-matrices", "disattenuated-correlations"]
+artifacts: ["correlations", "reliabilities"]
+authors: ["ian-hussey"]
 source_code: "Open"
+runs_on: "Own code"
 tool_url: "https://ianhussey.github.io/port/"
-language: "R"
+code_url: "https://github.com/ianhussey/port"
+last_checked: 2026-12-24
 ---
-
-A genuine correlation matrix is positive semi-definite. port asks whether any such matrix could round to the correlations that an article reports.
-
-- [Documentation](https://ianhussey.github.io/port/)
-- [Source code](https://github.com/ianhussey/port)

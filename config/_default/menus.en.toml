@@ -5,32 +5,32 @@
 [[main]]
   name = "About"
   pageRef = "about"
-  weight = 5
+  weight = 70
 
 [[main]]
   name = "Posts"
   pageRef = "posts"
-  weight = 10
+  weight = 50
   
 [[main]]
   name = "Guides"
   pageRef = "guides"
-  weight = 20
+  weight = 40
 
 [[main]]
   name = "Artifacts"
-  pageRef = "tags"
+  pageRef = "artifacts"
   weight = 30
 
 [[main]]
   name = "Tools"
   pageRef = "tools"
-  weight = 40
+  weight = 20
 
 [[main]]
   name = "Methods"
   pageRef = "methods"
-  weight = 50
+  weight = 10
 
 [[main]]
   name = "People"
@@ -41,7 +41,7 @@
   identifier = "github"
   pre = "github"
   url = "https://github.com/ianhussey/trustworthy.scientific.claims"
-  weight = 70
+  weight = 80
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before

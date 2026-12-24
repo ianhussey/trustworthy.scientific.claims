@@ -1,15 +1,12 @@
 ---
 title: "rsprite2"
-date: 2026-12-24
-draft: true
-summary: "An R package for SPRITE that also includes GRIM and GRIMMER tests."
+summary: "An R package for SPRITE that also has GRIM and GRIMMER tests."
 tool_type: "r-package"
-implements_methods: ["grim", "grimmer"]
+implements_methods: ["sprite", "grim", "grimmer"]
+artifacts: ["means", "standard-deviations", "sample-sizes", "scale-ranges"]
 multi_item: "Setting provided"
 source_code: "Open"
-tool_url: "https://cran.r-project.org/web/packages/rsprite2/rsprite2.pdf"
+runs_on: "Own code"
+tool_url: "https://lukaswallrich.github.io/rsprite2/"
+last_checked: 2026-12-24
 ---
-
-An R package for SPRITE that also includes GRIM and GRIMMER tests.
-
-- [rsprite2](https://cran.r-project.org/web/packages/rsprite2/rsprite2.pdf)

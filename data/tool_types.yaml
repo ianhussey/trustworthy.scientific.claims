@@ -1,0 +1,8 @@
+# Names for tool_type in the tools' front matter, in the order of the Tools page.
+- { id: r-package, name: "R package", plural: "R packages" }
+- { id: python-package, name: "Python package", plural: "Python packages" }
+- { id: web-app, name: "Web app", plural: "Web apps" }
+- { id: ai-tool, name: "AI tool", plural: "AI tools" }
+- { id: software, name: "Installed software", plural: "Installed software" }
+- { id: add-in, name: "Add-in", plural: "Add-ins" }
+- { id: database, name: "Database", plural: "Databases" }

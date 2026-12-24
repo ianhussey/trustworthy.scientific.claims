@@ -12,7 +12,7 @@ autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = false
 
-mainSections = ["methods", "tools", "guides", "posts"]
+mainSections = ["posts", "guides"]
 # robots = ""
 
 disableImageOptimization = false

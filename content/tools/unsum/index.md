@@ -1,15 +1,12 @@
 ---
 title: "unsum"
-date: 2026-12-24
-draft: true
-summary: "An R package that reconstructs raw data from summary statistics."
+summary: "An R package for CLOSURE, which lists every data set that fits the reported statistics."
 tool_type: "r-package"
-implements_methods: []
-multi_item: "Not recorded"
+implements_methods: ["closure"]
+artifacts: ["means", "standard-deviations", "sample-sizes", "scale-ranges"]
+authors: ["lukas-jung"]
 source_code: "Open"
-tool_url: "https://www.rdocumentation.org/packages/unsum/versions/0.2.0"
+runs_on: "Own code"
+tool_url: "https://lhdjung.github.io/unsum/"
+last_checked: 2026-12-24
 ---
-
-An R package that reconstructs raw data from summary statistics.
-
-- [unsum](https://www.rdocumentation.org/packages/unsum/versions/0.2.0)

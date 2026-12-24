@@ -1,0 +1,45 @@
+# The categories of methods, in the order of the Methods page. They follow the book's chapters.
+- id: granularity
+  name: "Granularity"
+  question: "Can whole-number data produce this value at all?"
+  book: "https://trustworthyresear.ch/chapters/granularity_methods.html"
+- id: bounds
+  name: "Bounds"
+  question: "Is the value within the limits that the scale or the other values set?"
+  book: "https://trustworthyresear.ch/chapters/bounds_methods.html"
+- id: combined
+  name: "Combined granularity and bounds"
+  question: "Both questions, answered together."
+  book: "https://trustworthyresear.ch/chapters/combined_granularity_and_bounds_methods.html"
+- id: recalculation
+  name: "Recalculation"
+  question: "Does recalculating the result give the same answer?"
+  book: "https://trustworthyresear.ch/chapters/recalculation_methods.html"
+- id: reconstruction
+  name: "Reconstruction"
+  question: "What data could have produced these statistics?"
+  book: "https://trustworthyresear.ch/chapters/reconstruction_resampling_simulation_methods.html"
+- id: effect-sizes
+  name: "Effect sizes"
+  question: "Is the size of the effect believable?"
+  book: "https://trustworthyresear.ch/chapters/effect_size_methods.html"
+- id: consistency
+  name: "Repetition and consistency"
+  question: "Do different accounts of the same study agree?"
+  book: "https://trustworthyresear.ch/chapters/repetition_and_consistency_methods.html"
+- id: design
+  name: "Design"
+  question: "Do the results fit the design that the article describes?"
+  book: "https://trustworthyresear.ch/chapters/design_methods.html"
+- id: references
+  name: "References and citations"
+  question: "Do the references exist, and do they support the claims?"
+  book: "https://trustworthyresear.ch/chapters/reference_and_citation_methods.html"
+- id: notices
+  name: "Post-publication notices"
+  question: "Has the article been corrected, retracted or questioned?"
+  book: "https://trustworthyresear.ch/chapters/post_publication_notices.html"
+- id: misinterpretation
+  name: "Misinterpretation"
+  question: "Do the conclusions follow from the results?"
+  book: "https://trustworthyresear.ch/chapters/misinterpretation_methods.html"

@@ -1,21 +1,17 @@
 ---
 title: "strait"
-date: 2025-02-16
-draft: false
-authors: ["ian-hussey", "lukas-jung", "jamie-cummins"]
-summary: "An R package that checks whether reported means and SDs are possible given the limits of the scale. Formerly called tides."
-aliases: ["/tools/tides/"]
-tags: ["r-package"]
-categories: ["means", "standard-deviations", "sample-sizes"]
+summary: "An R package that checks whether means and standard deviations are possible given the limits of the scale."
 tool_type: "r-package"
-implements_methods: ["grim", "grimmer"]
+implements_methods: ["mean-within-range", "sd-bounds", "brimmest", "grim", "grimmer"]
+artifacts: ["means", "scale-ranges", "sample-sizes", "standard-deviations"]
+authors: ["ian-hussey", "lukas-jung", "jamie-cummins"]
 multi_item: "Setting provided"
 source_code: "Open"
+runs_on: "Own code; scrutiny for GRIM and GRIMMER"
 tool_url: "https://ianhussey.github.io/strait/"
-language: "R"
+code_url: "https://github.com/ianhussey/strait"
+last_checked: 2026-12-24
+aliases: ["/tools/tides/"]
 ---
 
-When a measure has a known minimum and maximum, the reported mean limits which standard deviations are possible. strait calculates those limits and flags results that fall outside them. It also runs GRIM and GRIMMER, using scrutiny.
-
-- [Documentation](https://ianhussey.github.io/strait/)
-- [Source code](https://github.com/ianhussey/strait)
+strait was previously called tides.

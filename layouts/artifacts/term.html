@@ -1,0 +1,18 @@
+{{ define "main" }}
+  {{ $methods := (where .RegularPages "Section" "methods").ByTitle }}
+  {{ $tools := (where .RegularPages "Section" "tools").ByTitle }}
+  {{ $other := (where .RegularPages "Section" "not in" (slice "methods" "tools")).ByTitle }}
+  <header>
+    <p class="mt-5"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p>
+    <h1 class="mt-2 mb-6 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose">
+    {{ .Content }}
+    {{ if $methods }}<h2>Methods</h2>{{ partial "method-list.html" $methods }}{{ end }}
+    {{ if $other }}<h2>Guides</h2>{{ partial "method-list.html" $other }}{{ end }}
+  </section>
+  {{ if $tools }}
+    <section class="prose dark:prose-invert max-w-full"><h2>Tools</h2></section>
+    {{ partial "hexes.html" $tools }}
+  {{ end }}
+{{ end }}
