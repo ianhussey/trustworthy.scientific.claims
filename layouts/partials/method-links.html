@@ -1,0 +1,2 @@
+{{- /* Comma-separated links to methods. Context: a list of method folder names. */ -}}
+{{- range $i, $m := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (print "/methods/" $m) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ errorf "Unknown method %q" $m }}{{ end }}{{ end -}}

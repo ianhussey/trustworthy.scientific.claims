@@ -1,0 +1,24 @@
+{{ define "main" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose">
+    {{ .Content }}
+    <table>
+      <thead><tr><th>Reported</th><th>Methods that can check it</th></tr></thead>
+      <tbody>
+      {{ range $term := .Pages.ByWeight }}
+        {{ $methods := where $term.RegularPages "Section" "methods" }}
+        {{ if $methods }}
+          {{ $ids := slice }}
+          {{ range $methods.ByTitle }}{{ $ids = $ids | append .Params.methods_id }}{{ end }}
+          <tr>
+            <td><a href="{{ $term.RelPermalink }}">{{ $term.Title }}</a></td>
+            <td>{{ partial "method-links.html" $ids }}</td>
+          </tr>
+        {{ end }}
+      {{ end }}
+      </tbody>
+    </table>
+  </section>
+{{ end }}

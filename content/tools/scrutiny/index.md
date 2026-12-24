@@ -1,21 +1,14 @@
 ---
 title: "scrutiny"
-date: 2025-02-16
-draft: false
+summary: "An R package with GRIM, GRIMMER and DEBIT tests."
+tool_type: "r-package"
+implements_methods: ["grim", "grimmer", "debit"]
+artifacts: ["means", "sample-sizes", "standard-deviations"]
 authors: ["lukas-jung"]
-summary: "An R package for testing the consistency of reported statistics, implementing GRIM and GRIMMER tests."
-tags: ["r-package", "article", "means", "standard deviation"]
-categories: ["means", "standard-deviations"]
-implements_methods: ["grim", "grimmer"]
-tool_url: "https://github.com/ianhussey/scrutiny"
-language: "R"
+multi_item: "Setting provided"
+source_code: "Open"
+runs_on: "Own code"
+tool_url: "https://lhdjung.github.io/scrutiny/"
+code_url: "https://github.com/lhdjung/scrutiny"
+last_checked: 2026-12-24
 ---
-
-## scrutiny
-
-scrutiny is an R package for testing GRIM and GRIMMER.
-
-## Methods implemented
-
-- [GRIM](/methods/grim/) — tests whether reported means are consistent with integer data
-- [GRIMMER](/methods/grimmer/) — extends GRIM to standard deviations

@@ -1,0 +1,4 @@
+{{/* Methods with their summaries. Context: a list of method pages. */}}
+<ul>
+  {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>: {{ .Params.summary }}</li>{{ end }}
+</ul>

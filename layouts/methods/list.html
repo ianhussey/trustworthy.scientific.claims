@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose">
+    {{ .Content }}
+    {{ range $family := site.Data.method_families }}
+      <h2 id="{{ $family.id }}">{{ $family.name }}</h2>
+      <p>{{ $family.question }} <a href="{{ $family.book }}">Read the chapter</a></p>
+      {{ partial "method-list.html" (where $.RegularPages "Params.family" $family.id).ByTitle }}
+    {{ end }}
+  </section>
+{{ end }}

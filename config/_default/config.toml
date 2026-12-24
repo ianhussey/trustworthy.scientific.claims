@@ -22,7 +22,7 @@ buildFuture = false
 
 [taxonomies]
   tag = "tags"
-  category = "categories"
+  artifact = "artifacts"
   author = "authors"
   series = "series"
 
@@ -43,7 +43,7 @@ buildFuture = false
         weight = 100
 
     [[related.indices]]
-        name = "categories"
+        name = "artifacts"
         weight = 100
 
     [[related.indices]]

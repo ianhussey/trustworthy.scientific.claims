@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{/* Tools with a logo come first in the honeycomb */}}
+  {{ $logo := slice }}{{ $plain := slice }}
+  {{ range .RegularPages.ByTitle }}
+    {{ if .Resources.GetMatch "*hex*" }}{{ $logo = $logo | append . }}{{ else }}{{ $plain = $plain | append . }}{{ end }}
+  {{ end }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="prose dark:prose-invert max-w-prose">{{ .Content }}</section>
+  {{ partial "hexes.html" ($logo | append $plain) }}
+  {{ range $type := site.Data.tool_types }}
+    {{ $tools := where $.RegularPages "Params.tool_type" $type.id }}
+    {{ if $tools }}
+      <section class="prose dark:prose-invert w-full max-w-full">
+        <h2 id="{{ $type.id }}"><span class="type-key hex--{{ $type.id }}"></span>{{ $type.plural }}</h2>
+        {{ partial "tool-table.html" (dict "tools" $tools.ByTitle "showMethods" true) }}
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,7 @@
+{{- $id := .Page.Params.methods_id -}}
+{{- $tools := where (where site.RegularPages "Section" "tools") "Params.implements_methods" "intersect" (slice $id) -}}
+{{- if $tools -}}
+{{- partial "tool-table.html" (dict "tools" $tools.ByTitle "showMethods" false) -}}
+{{- else -}}
+<p>We have not listed any tools for this method yet.</p>
+{{- end -}}

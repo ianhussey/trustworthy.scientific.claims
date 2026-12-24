@@ -1,0 +1,24 @@
+{{/* Table of tools. Context: a dict of tools (list of pages) and showMethods (bool): true shows the methods, false shows the type. The multi-item column appears only if a tool records it. */}}
+{{ $showMulti := and (not .showMethods) (where .tools "Params.multi_item" "!=" nil) }}
+<div class="tool-table{{ if .showMethods }} tool-table--methods{{ end }}">
+<table>
+  <thead><tr>
+    <th>Tool</th>{{ if not .showMethods }}<th>Type</th>{{ end }}
+    {{ if .showMethods }}<th>Methods</th>{{ end }}
+    {{ if $showMulti }}<th>Multi-item scales</th>{{ end }}
+    <th>Runs on</th><th>Source code</th>
+  </tr></thead>
+  <tbody>
+  {{ range .tools }}
+    <tr>
+      <td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td>
+      {{ if not $.showMethods }}<td>{{ (index (where site.Data.tool_types "id" .Params.tool_type) 0).name }}</td>{{ end }}
+      {{ if $.showMethods }}<td>{{ partial "method-links.html" .Params.implements_methods }}</td>{{ end }}
+      {{ if $showMulti }}<td>{{ .Params.multi_item | default "Not recorded" }}</td>{{ end }}
+      <td>{{ .Params.runs_on | default "Not recorded" }}</td>
+      <td>{{ .Params.source_code | default "Not recorded" }}</td>
+    </tr>
+  {{ end }}
+  </tbody>
+</table>
+</div>

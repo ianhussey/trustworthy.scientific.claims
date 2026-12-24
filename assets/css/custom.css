@@ -1,0 +1,41 @@
+/* Honeycomb of tool logos: full rows alternate with rows that have one fewer hexagon and start half a hexagon in. */
+.hexes { container-type: inline-size; margin: 1.5rem 0 2.5rem; }
+.hexes-inner { --s: calc(16.66cqw - 8px); --m: 4px; display: grid; grid-template-columns: repeat(12, 8.33cqw); padding-bottom: calc(var(--s) * 0.2885); }
+.hexes .hex { grid-column-end: span 2; }
+@container (min-width: 780px) { .hexes .hex:nth-child(11n + 7) { grid-column-start: 2; } }
+@container (min-width: 560px) and (max-width: 779.9px) {
+  .hexes-inner { --s: calc(25cqw - 8px); grid-template-columns: repeat(8, 12.5cqw); }
+  .hexes .hex:nth-child(7n + 5) { grid-column-start: 2; }
+}
+@container (max-width: 559.9px) {
+  .hexes-inner { --s: calc(33.33cqw - 8px); grid-template-columns: repeat(6, 16.66cqw); }
+  .hexes .hex:nth-child(5n + 4) { grid-column-start: 2; }
+  .hexes .hex-name { font-size: 0.72rem; }
+}
+.hex {
+  display: inline-flex; align-items: center; justify-content: center; vertical-align: top; overflow: hidden;
+  width: var(--s); height: calc(var(--s) * 1.1547); margin: var(--m); margin-bottom: calc(var(--m) - var(--s) * 0.2885);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: #57606a; color: #fff; transition: filter 0.15s;
+}
+.hex:hover, .hex:focus-visible { filter: brightness(1.18); }
+.hex img { width: 100%; height: 100%; margin: 0; object-fit: cover; }
+.hex-name { font-size: 1.05rem; line-height: 1.2; font-weight: 700; text-align: center; padding: 0 0.6rem; }
+.hex--r-package { background: #1f5fa8; }
+.hex--python-package { background: #2f6f4f; }
+.hex--web-app { background: #7a4a9e; }
+.hex--ai-tool { background: #9a4a1f; }
+.tool-table { overflow-x: auto; }
+.tool-table table { min-width: 38rem; width: 100%; }
+.tool-table td:first-child { overflow-wrap: normal; word-break: normal; }
+.tool-table--methods table { table-layout: fixed; }
+.tool-table--methods th:nth-child(1) { width: 22%; }
+.tool-table--methods th:nth-child(2) { width: 42%; }
+.hex--software { background: #57606a; }
+.hex--add-in { background: #3d6b75; }
+.hex--database { background: #8a2f4c; }
+.tool-header { display: flex; justify-content: space-between; align-items: center; gap: 2rem; --s: 130px; --m: 0px; margin: 1.25rem 0 1.5rem; }
+.tool-header .hex { flex: none; margin: 0; }
+.tool-page th { text-align: left; white-space: nowrap; padding-right: 1.5rem; }
+/* Shows which hexagon colour belongs to each type of tool */
+.type-key { display: inline-block; width: 0.8em; height: 0.92em; margin-right: 0.4em; vertical-align: -0.08em; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
